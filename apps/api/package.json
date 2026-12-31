@@ -54,11 +54,11 @@
     "zod": "^4.4.3"
   },
   "devDependencies": {
-    "@temporalio/testing": "1.21.1",
-    "@nestjs/testing": "^11.1.28",
+    "@temporalio/testing": "1.28.0",
+    "@nestjs/testing": "^12.7.6",
     "@types/express": "^5.0.6",
     "@types/nodemailer": "^8.0.1",
-    "ajv": "^8.20.0",
+    "ajv": "^8.21.0",
     "ajv-formats": "^3.0.1"
   }
 }
